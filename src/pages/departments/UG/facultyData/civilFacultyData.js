@@ -200,6 +200,42 @@ const facultyData = {
       "linkedin": "https://www.linkedin.com/in/harshavardhan-v-s-43b589413/",
       "irins": "https://klsvdit.irins.org/profile/248737",
       "recognition": []
+    },
+    {
+      "id": "f-v-s-hegde",
+      "name": "Dr. V S Hegde",
+      "designation": "Adjunct faculty",
+      "role": "Adjunct faculty",
+      "image": "/FacultyCImages/VSH.jpeg",
+      "email": "vshegde2009@gmail.com",
+      "phone": "+91 9164718435",
+      "showPhone": false,
+      "experience": "36 years",
+      "description": "Explore my potential for the growth of an Individual, Institution and Society; develop resources for sustainable growth, Contribute to the growth of knowledge bank",
+      "bio": "Explore my potential for the growth of an Individual, Institution and Society; develop resources for sustainable growth, Contribute to the growth of knowledge bank",
+      "specializations": [
+        "Coastal Geomorphology",
+        "Sedimentation and coastal Zone management",
+        "Hard rock Geology and Economic Geology",
+        "Upland watershed management",
+      ],
+      "areas": [
+        "Coastal Geomorphology",
+        "Sedimentation and coastal Zone management",
+        "Hard rock Geology and Economic Geology",
+        "Upland watershed management",
+      ],
+      "courses": [
+        "Engineering Geology ",
+        "Photogrammetry and Remote Sensing ",
+        "Watershed Management ",
+        "Environment Engineering"
+      ],
+      "publications": 70,
+      "projects": 13,
+      "linkedin": "https://www.linkedin.com/in/venkatraman-hegde-98b024a4/",
+      "irins": "https://klsvdit.irins.org/profile/248737",
+      "recognition": ["National Science Teacher award","Guided 13 Ph.Ds","Receipient of Visiting Fellowship of INSA-DAAD"]
     }
   ]
 };
