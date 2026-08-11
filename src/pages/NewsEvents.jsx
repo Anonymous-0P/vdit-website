@@ -27,7 +27,7 @@ export const newsItems = [
     id: "n4",
     title: "ಕೆಎಲ್‌ಎಸ್ ವಿಡಿಐಟಿ, ಕೆಎಸ್‌ಎಂಸಿಎಲ್ ಒಪ್ಪಂದ",
     category: "Placement",
-    image: "/newspaper/4.png",
+    image: "/newspaper/news-4.png",
   },
   {
     id: "n5",
@@ -39,7 +39,7 @@ export const newsItems = [
     id: "n6",
     title: "ಕೆಎಲ್‌ಎಸ್ ವಿಡಿಐಟಿ, ರಾಜ್ಯ ಖನಿಜ ನಿಗಮ ನಡೆಸುವ ಸಂಶೋಧನಾ ಒಪ್ಪಂದ",
     category: "Recruitment",
-    image: "/newspaper/6.png",
+    image: "/newspaper/news-6.png",
   },
   {
     id: "n7",
@@ -57,13 +57,13 @@ export const newsItems = [
     id: "n9",
     title: "ವಿಡಿಐಟಿ ಕಾಲೇಜ್ ಸಂಶೋಧನಾ ಕಾರ್ಯಕ್ಕೆ ಪೇಟೆಂಟ್",
     category: "Research",
-    image: "/newspaper/9.jpg",
+    image: "/newspaper/news-9.jpg",
   },
   {
     id: "n10",
     title: "ವಿಡಿಐಟಿ ಪ್ರಾಧ್ಯಾಪಕರ ಪ್ರಾಜೆಕ್ಟ್‌ಗೆ ಪೇಟೆಂಟ್",
     category: "Achievement",
-    image: "/newspaper/10.jpg",
+    image: "/newspaper/news-10.jpg",
   },
    {
   id: "n11",
