@@ -1,0 +1,30 @@
+(node:6552) [DEP_WEBPACK_DEV_SERVER_ON_AFTER_SETUP_MIDDLEWARE] DeprecationWarning: 'onAfterSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:6552) [DEP_WEBPACK_DEV_SERVER_ON_BEFORE_SETUP_MIDDLEWARE] DeprecationWarning: 'onBeforeSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+(node:6552) [DEP_WEBPACK_COMPILATION_ASSETS] DeprecationWarning: Compilation.assets will be frozen in future, all modifications are deprecated.
+BREAKING CHANGE: No more changes should happen to Compilation.assets after sealing the Compilation.
+	Do changes to assets earlier, e. g. in Compilation.hooks.processAssets.
+	Make sure to select an appropriate stage from Compilation.PROCESS_ASSETS_STAGE_*.
+C:\Users\Workstation\Desktop\VDITMAIN\klsvdit-main\frontend\node_modules\react-scripts\scripts\start.js:19
+  throw err;
+  ^
+
+Error: EBUSY: resource busy or locked, watch 'C:\Users\Workstation\Desktop\VDITMAIN\klsvdit-main\frontend\public\PG_images\thermal\FLUKE TI- 400.jpg'
+    at FSWatcher.<computed> (node:internal/fs/watchers:321:19)
+    at Object.watch (node:fs:2532:36)
+    at createFsWatchInstance (C:\Users\Workstation\Desktop\VDITMAIN\klsvdit-main\frontend\node_modules\chokidar\lib\nodefs-handler.js:119:15)
+    at setFsWatchListener (C:\Users\Workstation\Desktop\VDITMAIN\klsvdit-main\frontend\node_modules\chokidar\lib\nodefs-handler.js:166:15)
+    at NodeFsHandler._watchWithNodeFs (C:\Users\Workstation\Desktop\VDITMAIN\klsvdit-main\frontend\node_modules\chokidar\lib\nodefs-handler.js:331:14)
+    at NodeFsHandler._handleFile (C:\Users\Workstation\Desktop\VDITMAIN\klsvdit-main\frontend\node_modules\chokidar\lib\nodefs-handler.js:395:23)
+    at NodeFsHandler._addToNodeFs (C:\Users\Workstation\Desktop\VDITMAIN\klsvdit-main\frontend\node_modules\chokidar\lib\nodefs-handler.js:637:21)
+Emitted 'error' event on FSWatcher instance at:
+    at FSWatcher._handleError (C:\Users\Workstation\Desktop\VDITMAIN\klsvdit-main\frontend\node_modules\chokidar\index.js:647:10)
+    at NodeFsHandler._addToNodeFs (C:\Users\Workstation\Desktop\VDITMAIN\klsvdit-main\frontend\node_modules\chokidar\lib\nodefs-handler.js:645:18) {
+  errno: -4082,
+  syscall: 'watch',
+  code: 'EBUSY',
+  path: 'C:\\Users\\Workstation\\Desktop\\VDITMAIN\\klsvdit-main\\frontend\\public\\PG_images\\thermal\\FLUKE TI- 400.jpg',
+  filename: 'C:\\Users\\Workstation\\Desktop\\VDITMAIN\\klsvdit-main\\frontend\\public\\PG_images\\thermal\\FLUKE TI- 400.jpg'
+}
+
+Node.js v26.1.0
