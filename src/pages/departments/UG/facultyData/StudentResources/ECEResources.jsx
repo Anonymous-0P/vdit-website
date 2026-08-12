@@ -12,8 +12,8 @@ export const resourcePage = {
       title: "Syllabus",
       items: [
         {
-          label: "VTU Syllabus",
-          href: "https://drive.google.com/drive/folders/18CGuoiiLd1iEpPUaObQQUBrqrgrG78p1?usp=drive_link",
+          label: "7th Sem IA Syllabus",
+          href: "/resources/student-resources/ece/vtu-syllabus/7th_IA_Syllabus.pdf",
         },
       ],
     },
